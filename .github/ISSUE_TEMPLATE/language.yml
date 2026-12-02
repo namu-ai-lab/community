@@ -1,38 +1,38 @@
-name: Ask for a language · Demander une langue
-description: A language Namu does not cover yet · Une langue que Namu ne couvre pas encore
-title: "Language: "
-labels: ["language request"]
+name: Demander une langue · Ask for a language
+description: Une langue que Namu ne couvre pas encore · A language Namu does not cover yet
+title: "Langue : "
+labels: ["demande de langue"]
 body:
   - type: markdown
     attributes:
       value: |
-        We read every request. We cannot promise when a language will come: it depends on recordings, on people who can check the results, and on partners.
         Nous lisons chaque demande. Nous ne pouvons pas promettre quand une langue arrivera : cela dépend des enregistrements, de personnes qui peuvent vérifier les résultats, et de partenaires.
+        We read every request. We cannot promise when a language will come: it depends on recordings, on people who can check the results, and on partners.
   - type: input
     id: language
     attributes:
-      label: Language · Langue
-      description: Its name, and the other names people use for it. · Son nom, et les autres noms qu’on lui donne.
+      label: Langue · Language
+      description: Son nom, et les autres noms qu’on lui donne. · Its name, and the other names people use for it.
     validations:
       required: true
   - type: input
     id: where
     attributes:
-      label: Where it is spoken · Où on la parle
+      label: Où on la parle · Where it is spoken
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why it matters to you · Pourquoi elle compte pour vous
-      description: Optional. · Facultatif.
+      label: Pourquoi elle compte pour vous · Why it matters to you
+      description: Facultatif. · Optional.
   - type: checkboxes
     id: help
     attributes:
-      label: How you could help · Comment vous pourriez aider
-      description: Optional. · Facultatif.
+      label: Comment vous pourriez aider · How you could help
+      description: Facultatif. · Optional.
       options:
-        - label: I speak it and could record my voice · Je la parle et je pourrais enregistrer ma voix
-        - label: I could check transcripts or translations · Je pourrais vérifier des transcriptions ou des traductions
-        - label: I know texts or recordings in it · Je connais des textes ou des enregistrements dans cette langue
-        - label: I know an organisation that works in it · Je connais une organisation qui travaille dans cette langue
+        - label: Je la parle et je pourrais enregistrer ma voix · I speak it and could record my voice
+        - label: Je pourrais vérifier des transcriptions ou des traductions · I could check transcripts or translations
+        - label: Je connais des textes ou des enregistrements dans cette langue · I know texts or recordings in it
+        - label: Je connais une organisation qui travaille dans cette langue · I know an organisation that works in it

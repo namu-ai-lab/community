@@ -1,44 +1,44 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/namu-github-en-kola.png">
-  <img alt="Namu. AI that speaks our languages." src="assets/namu-github-en.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/namu-github-fr-kola.png">
+  <img alt="Namu. L’IA qui parle nos langues." src="assets/namu-github-fr.png">
 </picture>
 
-# Namu community
+# Communauté Namu
 
-English · [Français](README.fr.md)
+Français · [English](README.en.md)
 
-This is where people who speak the languages of the Sahel, and people who build with them, talk with the Namu team and with each other.
+C’est ici que celles et ceux qui parlent les langues du Sahel, et celles et ceux qui construisent avec, échangent avec l’équipe de Namu et entre eux.
 
-## Start here
+## Par où commencer
 
-| I want to | Go to |
+| Je veux | Aller à |
 | --- | --- |
-| Ask a question | [Q&A](https://github.com/namu-ai-lab/community/discussions/categories/q-a) |
-| Share an idea | [Ideas](https://github.com/namu-ai-lab/community/discussions/categories/ideas) |
-| Show what I built with Namu | [Show and tell](https://github.com/namu-ai-lab/community/discussions/categories/show-and-tell) |
-| Report a mistake Namu made | [Report a mistake](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) |
-| Ask for a language | [Ask for a language](https://github.com/namu-ai-lab/community/issues/new?template=language.yml) |
-| Report a bug in the SDKs | [namu-sdks issues](https://github.com/namu-ai-lab/namu-sdks/issues) |
-| Report a security problem | [Privately, by email](https://github.com/namu-ai-lab/.github/blob/main/SECURITY.md) |
+| Poser une question | [Q&A](https://github.com/namu-ai-lab/community/discussions/categories/q-a) |
+| Partager une idée | [Ideas](https://github.com/namu-ai-lab/community/discussions/categories/ideas) |
+| Montrer ce que j’ai construit avec Namu | [Show and tell](https://github.com/namu-ai-lab/community/discussions/categories/show-and-tell) |
+| Signaler une erreur de Namu | [Signaler une erreur](https://github.com/namu-ai-lab/community/issues/new?template=mistake.yml) |
+| Demander une langue | [Demander une langue](https://github.com/namu-ai-lab/community/issues/new?template=language.yml) |
+| Signaler un bug dans les SDK | [Issues de namu-sdks](https://github.com/namu-ai-lab/namu-sdks/issues) |
+| Signaler un problème de sécurité | [En privé, par e-mail](https://github.com/namu-ai-lab/.github/blob/main/SECURITY.md) |
 
-## Report a mistake
+## Signaler une erreur
 
-Namu is still learning our languages, and it makes mistakes: a word misheard, a tone said wrong, a sentence translated badly. Someone who speaks the language hears it at once. Tell us the language, what Namu gave you and what is right. We read every report and use them to find where our models fail.
+Namu apprend encore nos langues, et il se trompe : un mot mal entendu, un ton mal prononcé, une phrase mal traduite. Celui qui parle la langue l’entend tout de suite. Dites-nous la langue, ce que Namu vous a rendu et ce qui est juste. Nous lisons chaque signalement et nous nous en servons pour trouver où nos modèles échouent.
 
-Reports are public. Leave out phone numbers, personal details and anyone else’s voice.
+Les signalements sont publics. N’y mettez ni numéro de téléphone, ni données personnelles, ni la voix de quelqu’un d’autre.
 
-## Lend your voice
+## Prêter votre voix
 
-[Ma voix compte](https://contribuer.namuai-lab.com) is where we record our languages, with the consent of the people who speak them. It works in Hausa, Zarma, Fulfulde, Kanuri and Tamasheq.
+[Ma voix compte](https://contribuer.namuai-lab.com) est l’endroit où nous enregistrons nos langues, avec l’accord de celles et ceux qui les parlent. Il fonctionne en hausa, zarma, peul, kanouri et tamasheq.
 
-## House rules
+## Règles de la maison
 
-- Every language, and every way of speaking it, is welcome. Do not rank languages, accents or the people who speak them.
-- Never share someone’s voice, phone number or personal details without their consent.
-- Never post an API key.
+- Toutes les langues, et toutes les façons de les parler, sont les bienvenues. Ne classez pas les langues, les accents ni les gens qui les parlent.
+- Ne partagez jamais la voix, le numéro ou les données personnelles de quelqu’un sans son accord.
+- Ne publiez jamais une clé d’API.
 
-The full [code of conduct](https://github.com/namu-ai-lab/.github/blob/main/CODE_OF_CONDUCT.md) applies here.
+Le [code de conduite](https://github.com/namu-ai-lab/.github/blob/main/CODE_OF_CONDUCT.md) complet s’applique ici.
 
-## Elsewhere
+## Ailleurs
 
-[namuai-lab.com](https://www.namuai-lab.com) · [Developers](https://developers.namuai-lab.com) · [WhatsApp community](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namu-a) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.inc) · [contact@namuai.org](mailto:contact@namuai.org)
+[namuai-lab.com](https://www.namuai-lab.com/fr) · [Développeurs](https://developers.namuai-lab.com) · [Communauté WhatsApp](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namu-a) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.inc) · [contact@namuai.org](mailto:contact@namuai.org)
