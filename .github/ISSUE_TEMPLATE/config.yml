@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question · Poser une question
+    url: https://github.com/namu-ai-lab/community/discussions/categories/q-a
+    about: Questions about Namu, the API or our languages · Questions sur Namu, l’API ou nos langues
+  - name: A bug in the SDKs · Un bug dans les SDK
+    url: https://github.com/namu-ai-lab/namu-sdks/issues
+    about: The Python and JavaScript libraries · Les bibliothèques Python et JavaScript
+  - name: A security problem · Un problème de sécurité
+    url: https://github.com/namu-ai-lab/.github/blob/main/SECURITY.md
+    about: Report it privately, never in a public issue · Signalez-le en privé, jamais dans une issue publique
+  - name: WhatsApp community · Communauté WhatsApp
+    url: https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV
+    about: News and conversation, in French · Nouvelles et échanges, en français

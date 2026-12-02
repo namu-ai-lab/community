@@ -1,0 +1,38 @@
+name: Ask for a language · Demander une langue
+description: A language Namu does not cover yet · Une langue que Namu ne couvre pas encore
+title: "Language: "
+labels: ["language request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We read every request. We cannot promise when a language will come: it depends on recordings, on people who can check the results, and on partners.
+        Nous lisons chaque demande. Nous ne pouvons pas promettre quand une langue arrivera : cela dépend des enregistrements, de personnes qui peuvent vérifier les résultats, et de partenaires.
+  - type: input
+    id: language
+    attributes:
+      label: Language · Langue
+      description: Its name, and the other names people use for it. · Son nom, et les autres noms qu’on lui donne.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it is spoken · Où on la parle
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you · Pourquoi elle compte pour vous
+      description: Optional. · Facultatif.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: How you could help · Comment vous pourriez aider
+      description: Optional. · Facultatif.
+      options:
+        - label: I speak it and could record my voice · Je la parle et je pourrais enregistrer ma voix
+        - label: I could check transcripts or translations · Je pourrais vérifier des transcriptions ou des traductions
+        - label: I know texts or recordings in it · Je connais des textes ou des enregistrements dans cette langue
+        - label: I know an organisation that works in it · Je connais une organisation qui travaille dans cette langue
