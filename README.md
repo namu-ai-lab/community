@@ -41,4 +41,4 @@ Le [code de conduite](https://github.com/namu-ai-lab/.github/blob/main/CODE_OF_C
 
 ## Ailleurs
 
-[namuai-lab.com](https://www.namuai-lab.com/fr) · [Développeurs](https://developers.namuai-lab.com) · [Communauté WhatsApp](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namu-a) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.inc) · [contact@namuai.org](mailto:contact@namuai.org)
+[namuai-lab.com](https://www.namuai-lab.com/fr) · [Développeurs](https://developers.namuai-lab.com) · [Communauté WhatsApp](https://chat.whatsapp.com/FT7S4XYFWTbB8yqZ5YzpWV) · [LinkedIn](https://www.linkedin.com/company/namuailab) · [X](https://x.com/namuai) · [Instagram](https://www.instagram.com/namuai.lab/) · [contact@namuai.org](mailto:contact@namuai.org)
