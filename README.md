@@ -29,7 +29,7 @@ Les signalements sont publics. N’y mettez ni numéro de téléphone, ni donné
 
 ## Prêter votre voix
 
-[Ma voix compte](https://contribuer.namuai-lab.com) est l’endroit où nous enregistrons nos langues, avec l’accord de celles et ceux qui les parlent. Il fonctionne en hausa, zarma, peul, kanouri et tamasheq.
+[Ma voix compte](https://contribuer.namu.ne) est l’endroit où nous enregistrons nos langues, avec l’accord de celles et ceux qui les parlent. Il fonctionne en hausa, zarma, peul, kanouri et tamasheq.
 
 ## Règles de la maison
 

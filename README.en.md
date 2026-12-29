@@ -29,7 +29,7 @@ Reports are public. Leave out phone numbers, personal details and anyone else’
 
 ## Lend your voice
 
-[Ma voix compte](https://contribuer.namuai-lab.com) is where we record our languages, with the consent of the people who speak them. It works in Hausa, Zarma, Fulfulde, Kanuri and Tamasheq.
+[Ma voix compte](https://contribuer.namu.ne) is where we record our languages, with the consent of the people who speak them. It works in Hausa, Zarma, Fulfulde, Kanuri and Tamasheq.
 
 ## House rules
 
