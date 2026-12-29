@@ -40,7 +40,7 @@ body:
     attributes:
       label: Où · Where
       options:
-        - namuai-lab.com
+        - namu.ne
         - L’API Namu · The Namu API
         - Ma voix compte
         - Ailleurs · Somewhere else
